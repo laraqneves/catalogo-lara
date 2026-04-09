@@ -1,0 +1,22 @@
+.footer {
+  display: flex;
+ justify-content: space-evenly;
+  padding: 40px;
+  background-color: #8a9e8a;
+  margin-top: 40px;
+}
+
+.footer h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.footer h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}

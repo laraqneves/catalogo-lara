@@ -1,0 +1,29 @@
+.camisetas .cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.camisetas .card img {
+  width: 350px;
+}
+
+.camisetas h2 {
+  font-size: 14px;
+  padding: 20px;
+}
+
+.camisetas h6 {
+    margin-left: 20px;
+  
+}
+
+.camisetas .card-nome {
+  font-size: 14px;
+}
+
+.camisetas .card-preco {
+  font-size: 16px;
+  font-weight: bold;
+}

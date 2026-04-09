@@ -1,0 +1,24 @@
+.moletom h2 {
+  font-size: 14px;
+  padding: 20px;
+}
+
+.moletom .cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.moletom .card img {
+  width: 350px;
+}
+
+.moletom .card-nome {
+  font-size: 14px;
+}
+
+.moletom .card-preco {
+  font-size: 16px;
+  font-weight: bold;
+}

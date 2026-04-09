@@ -1,0 +1,26 @@
+.lancamentos h2 {
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+  color: red;
+}
+
+.lancamentos .cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.lancamentos .card img {
+  width: 350px;
+}
+
+.lancamentos .card-nome {
+  font-size: 14px;
+}
+
+.lancamentos .card-preco {
+  font-size: 16px;
+  font-weight: bold;
+}
